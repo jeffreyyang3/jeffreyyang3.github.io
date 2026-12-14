@@ -58,7 +58,7 @@
         }
       ],
       "highlights": [
-        "Owned the Java/Spring Boot backend for the Celonis Knowledge Model: a formula + configuration store and business semantic layer powering all data queries throughout the platform’s modern products.",
+        "Owned the Java/Spring Boot backend and Angular frontend for the Celonis Knowledge Model: a business semantic layer powering all data queries throughout the platform’s modern products.",
         "Led a cross-team initiative to reduce latency in main product (Celonis Studio) query execution path from ~600 to ~200ms p95 over multiple quarters through instrumentation, caching, eager fetching, and cross-team investigation, prioritization.",
         "Shipped a formula dependency tracking feature reaching 700+ weekly active users, surfacing usages of saved formulas globally. Utilized Datadog, usage analytics, and load testing to validate and align stakeholders to an on demand lookup architecture, avoiding multi-quarter platform dependencies.",
         "Technical lead for Knowledge Model Object-Centric event logs, the first product leveraging virtual tables at Celonis, enabling users to develop event logs without repeating hours-long data loads.",
