@@ -87,6 +87,16 @@ test("canonical resume validates and preserves the source facts", () => {
     })),
     [
       {
+        company: "Hadrian Automation",
+        positions: [
+          {
+            title: "Software Engineer",
+            startDate: "2026-09",
+            endDate: "2026-12",
+          },
+        ],
+      },
+      {
         company: "Celonis",
         positions: [
           {
@@ -125,17 +135,17 @@ test("canonical resume validates and preserves the source facts", () => {
   );
   assert.deepEqual(
     resume.experience.map(({ highlights }) => highlights.length),
-    [9, 4, 5],
+    [3, 8, 1, 1],
   );
   assert.deepEqual(resume.technologies, [
     "Java",
-    "JavaScript/TypeScript",
     "Spring Boot",
+    "JavaScript/TypeScript",
+    "PostgreSQL",
+    "MongoDB",
     "React",
     "Angular",
-    "Vue",
-    "Ruby on Rails",
-    "MongoDB",
+    "Rails",
   ]);
   assert.equal(Object.hasOwn(resume.contact, "phone"), false);
   assert.deepEqual(resume.education, [
@@ -190,10 +200,12 @@ test("schema rejects missing, unknown, and malformed data", () => {
 test("custom validation rejects duplicate IDs and impossible chronology", () => {
   expectInvalid((candidate) => {
     candidate.education[0].id = candidate.experience[0].id;
-  }, /duplicate IDs: celonis/u);
+  }, /duplicate IDs: hadrian-automation/u);
 
   expectInvalid((candidate) => {
-    candidate.experience[1].positions[0].endDate = "2022-01";
+    candidate.experience.find(
+      (role) => role.id === "opendoor",
+    ).positions[0].endDate = "2022-01";
   }, /opendoor Software Engineer ends before it starts/u);
 });
 
@@ -325,7 +337,7 @@ test("generated HTML has the required semantic structure and links", () => {
   assert.ok(
     links.some(
       (link) =>
-        attribute(link, "href") === "https://www.linkedin.com/in/jeffreyyang3",
+        attribute(link, "href") === "https://linkedin.com/in/jeffreyyang3",
     ),
   );
   assert.ok(
@@ -378,7 +390,7 @@ test("generated HTML has the required semantic structure and links", () => {
   );
   assert.match(
     textContent(technologies),
-    /Java, JavaScript\/TypeScript, Spring Boot, React, Angular, Vue, Ruby on Rails, MongoDB/u,
+    /Java, Spring Boot, JavaScript\/TypeScript, PostgreSQL, MongoDB, React, Angular, Rails/u,
   );
   const graduationDate = nodes.find(
     (element) =>

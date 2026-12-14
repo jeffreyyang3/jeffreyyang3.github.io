@@ -18,12 +18,29 @@
         "id": "linkedin",
         "label": "LinkedIn",
         "display": "linkedin.com/in/jeffreyyang3",
-        "url": "https://www.linkedin.com/in/jeffreyyang3"
+        "url": "https://linkedin.com/in/jeffreyyang3"
       }
     ]
   },
   "summary": "Senior software engineer with 5+ years of full-stack experience across consumer and enterprise products.",
   "experience": [
+    {
+      "id": "hadrian-automation",
+      "company": "Hadrian Automation",
+      "location": "Torrance, CA",
+      "positions": [
+        {
+          "title": "Software Engineer",
+          "startDate": "2026-09",
+          "endDate": "2026-12"
+        }
+      ],
+      "highlights": [
+        "Worked across Hadrian’s CMM (coordinate measuring machine) software stack, spanning project management tools in Electron/React/Node.js, an edge-deployed C# .NET automation bridge for PC-DMIS, and live machine orchestration software.",
+        "Reverse-engineered the syntax of PC-DMIS’s proprietary language to build a parser for 300+ command types, enabling static analysis. Created a parallel, multi agent development loop to develop + verify the parser with thousands of pages of documentation, using PC-DMIS COM API outputs as ground truth.",
+        "Created a typed interop contract with hard and soft guardrails, used by CMM programmers to safely and independently extend Hadrian’s desktop application with self-built software."
+      ]
+    },
     {
       "id": "celonis",
       "company": "Celonis",
@@ -41,15 +58,14 @@
         }
       ],
       "highlights": [
-        "Owned the Celonis Knowledge Model backend: a user configuration store, and business semantic layer powering all data queries throughout the platform in non-legacy products",
-        "Led planning, design, and implementation for product features and engineering initiatives. Coordinated discussion, work and prioritization across multiple engineering teams, product areas, countries",
-        "Reduced latency in main product (Celonis Studio) query execution path from ~600 to ~200ms over a quarter through instrumentation, caching, eager fetching, and cross-team investigation + prioritization",
-        "Primary technical lead for foundational Knowledge Model Object-Centric event logs feature, creating a base framework and philosophy for virtual table use, built upon by other teams in later products.",
-        "Heavily utilized Claude Code and Codex for spec-driven agentic engineering, company-wide codebase research, large scale refactoring / codebase maintenance, MCPs (Datadog, Slack, Jira, and more). Created coding standards, reusable scaffolding plans, business context summaries for agents",
+        "Owned the Java/Spring Boot backend for the Celonis Knowledge Model: a formula + configuration store and business semantic layer powering all data queries throughout the platform’s modern products.",
+        "Led a cross-team initiative to reduce latency in main product (Celonis Studio) query execution path from ~600 to ~200ms p95 over multiple quarters through instrumentation, caching, eager fetching, and cross-team investigation, prioritization.",
+        "Shipped a formula dependency tracking feature reaching 700+ weekly active users, surfacing usages of saved formulas globally. Utilized Datadog, usage analytics, and load testing to validate and align stakeholders to an on demand lookup architecture, avoiding multi-quarter platform dependencies.",
+        "Technical lead for Knowledge Model Object-Centric event logs, the first product leveraging virtual tables at Celonis, enabling users to develop event logs without repeating hours-long data loads.",
+        "Created a framework for virtual table registration with shared interfaces and code ownership boundaries, enabling multiple engineering teams to independently build and launch new product capabilities.",
         "Direct technical advisory and implementation for enterprise customers; developed custom migration tooling to enable successful retirement of a legacy product",
-        "Created Jest based API testing framework with strongly typed clients, authentication, automated setup and cleanup actively used and contributed to by multiple teams",
-        "Frontend feature development for Q&A based business data explorations Angular application",
-        "Gave tech talks for LA, Bay Area, Munich audiences: Playwright integration testing, Latency investigations, custom integration testing framework, virtual table product / engineering philosophies"
+        "Built a shared Jest-based API testing framework with strongly typed clients, built-in authentication, and automated test setup and teardown, adopted and extended by multiple engineering teams.",
+        "Gave tech talks for LA, Bay Area, Munich audiences: Playwright integration testing, Latency investigations, integration testing framework, virtual table product / engineering philosophies"
       ]
     },
     {
@@ -64,10 +80,7 @@
         }
       ],
       "highlights": [
-        "Full stack engineer on home browsing experience, and ops-focused internal tooling",
-        "React Native mobile app (React Native) and web feature development for home browsing, tour scheduling, home unlocks",
-        "Rails / MongoDB backend work in operational and marketing SMS, email using Twilio, Litmus",
-        "Monitoring, analytics, and analysis using Datadog, Amplitude, Optimizely, Snowflake"
+        "Full stack, Rails, TypeScript, React, MongoDB, Twilio for browsing listings, scheduling tours, marketing comms, home access, internal tools for real estate agent CRM and tour coordination."
       ]
     },
     {
@@ -82,23 +95,19 @@
         }
       ],
       "highlights": [
-        "Primary frontend engineer for features including bulk closet actions, seller clienteling tools, mobile-web listing creation, and listing tags using Vue.js and Node",
-        "Wrote documents for technical implementation, scoping, rollout plans.",
-        "Post-launch + continuous monitoring using clickstream data, Kibana, and Datadog",
-        "Developed web features to run inside native mobile webviews",
-        "Migrated web and mobile features from Rails/jQuery SSR frontend to Vue.js"
+        "Primary frontend engineer for features including bulk closet actions, seller clienteling tools, mobile-web listing creation, and listing tags using Vue.js and Node.js"
       ]
     }
   ],
   "technologies": [
     "Java",
-    "JavaScript/TypeScript",
     "Spring Boot",
+    "JavaScript/TypeScript",
+    "PostgreSQL",
+    "MongoDB",
     "React",
     "Angular",
-    "Vue",
-    "Ruby on Rails",
-    "MongoDB"
+    "Rails"
   ],
   "education": [
     {
